@@ -1,0 +1,93 @@
+# Android Studio / Gradle
+*.iml
+.gradle/
+build/
+/local.properties
+.externalNativeBuild/
+.cxx/
+/captures
+
+# IDE
+/.idea/caches/
+/.idea/libraries/
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/*.iml
+/.idea/gradle.xml
+/.idea/jarRepositories.xml
+/.idea/deploymentTargetDropDown.xml
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.nfs*
+
+# Kotlin
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+
+# APK / AAB / Binary outputs
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Test outputs
+/app/build/
+/app/release/
+
+# Keystore files (security)
+*.jks
+*.keystore
+
+# Credentials / Secrets
+*.pem
+*.pk8
+*.x509
+secrets.properties
+credentials.json
+google-services.json
+
+# Proguard
+proguard/
+mapping.txt
+
+# Logs
+logs/
+*.log
+
+# Coverage
+coverage/
+jacoco/
+*.exec
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Native libraries (will be handled by LFS if needed)
+# *.so files in jniLibs should be tracked
+
+# Local environment
+.env
+.env.local
+.env.*.local
